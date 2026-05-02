@@ -1,0 +1,36 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f4f7f6;
+}
+
+/* Contenedor principal que ocupa toda la pantalla */
+.app-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* Layout que divide el Sidebar del contenido principal */
+.main-layout {
+  display: flex;
+  flex: 1;
+}
+
+/* Clase para el Sidebar (según el ajuste de la guía) */
+.sidebar {
+  width: 250px;
+  background-color: #ffffff;
+  border-right: 1px solid #e0e0e0;
+}
+
+/* Clase para el Dashboard (según el ajuste de la guía) */
+.dashboard-content {
+  flex: 1;
+  padding: 20px;
+}
